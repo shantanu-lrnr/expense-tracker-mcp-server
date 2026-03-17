@@ -1,0 +1,40 @@
+{
+  "income_sources": [
+    {
+      "name": "Salary",
+      "description": "Monthly salary received from employer"
+    },
+    {
+      "name": "Freelance",
+      "description": "Income earned from freelance or contract work"
+    },
+    {
+      "name": "Business",
+      "description": "Profit or revenue from business activities"
+    },
+    {
+      "name": "Investment",
+      "description": "Income from dividends, stocks, mutual funds, or interest"
+    },
+    {
+      "name": "Rental",
+      "description": "Income received from renting property"
+    },
+    {
+      "name": "Gift",
+      "description": "Money received as gifts from family or friends"
+    },
+    {
+      "name": "Bonus",
+      "description": "Extra income received as bonus or incentives"
+    },
+    {
+      "name": "Refund",
+      "description": "Money returned from previous purchases or services"
+    },
+    {
+      "name": "Side Hustle",
+      "description": "Income earned from side projects or part-time work"
+    }
+  ]
+}

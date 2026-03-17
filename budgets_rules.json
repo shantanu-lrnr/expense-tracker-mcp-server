@@ -1,0 +1,28 @@
+{
+  "budget_status_rules": [
+    {
+      "rule": "When a user asks about budget status, the system must calculate spending only for the requested category."
+    },
+    {
+      "rule": "Spending must be calculated by summing the expense amounts for that category."
+    },
+    {
+      "rule": "Budget status must include the monthly budget limit, total spent amount, and remaining budget."
+    },
+    {
+      "rule": "Remaining budget must be calculated as monthly_limit minus total_spent."
+    },
+    {
+      "rule": "If no expenses exist for the category, spent amount must be treated as zero."
+    },
+    {
+      "rule": "If no budget is defined for the category, the system should inform the user that no budget is set."
+    },
+    {
+      "rule": "If spending exceeds the budget limit, the system should mark the category as over budget."
+    },
+    {
+      "rule": "If spending reaches more than 80 percent of the budget, the system should warn the user."
+    }
+  ]
+}
